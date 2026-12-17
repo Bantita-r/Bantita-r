@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 336" width="1080" height="336" role="img" aria-labelledby="title">
+<title id="title">Hello World! I'm Bantita, ก้าว. Digital Technology student.</title>
+<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#193ed2}
+.label{font: bold 18px 'Courier New',monospace;letter-spacing:2px}
+@media (prefers-reduced-motion:no-preference){.spark{animation:turn 12s linear infinite;transform-origin:956px 76px}@keyframes turn{to{transform:rotate(360deg)}}}
+</style>
+<defs>
+<pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#c1d4fc" stroke-width="1.4"/></pattern>
+<path id="star" d="M0 -42 Q4 -4 42 0 Q4 4 0 42 Q-4 4 -42 0 Q-4 -4 0 -42"/>
+</defs>
+<rect width="1080" height="336" rx="26" fill="#e8f2ff"/>
+<rect x="612" width="468" height="336" rx="26" fill="url(#grid)"/>
+<g transform="translate(50 43)">
+<rect width="198" height="38" rx="19" fill="#193ed2"/>
+<text class="label" x="99" y="25" text-anchor="middle" style="fill:white">HELLO WORLD!</text>
+<text x="220" y="25" class="label">@BANTITA-R</text>
+</g>
+<path d="M48 211L556 192" stroke="#d2fc51" stroke-width="35"/>
+<text x="39" y="222" font-size="146" font-weight="900" font-style="italic" letter-spacing="-9">Bantita</text>
+<text x="50" y="287" font-size="28" font-weight="bold">Digital Technology Student</text>
+<g transform="translate(823 171) rotate(-16)" stroke="#193ed2" stroke-width="5">
+<ellipse rx="223" ry="70" fill="none"/>
+<circle cx="6" cy="9" r="110" fill="#193ed2"/>
+<circle r="110" fill="#d2fc51"/>
+<g fill="#193ed2" stroke="none"><ellipse cx="-34" cy="-26" rx="10" ry="23"/><ellipse cx="34" cy="-26" rx="10" ry="23"/></g>
+<path d="M-59 13C-38 78 38 78 59 13" stroke-width="9" fill="none" stroke-linecap="round"/>
+<path d="M-223 0A223 70 0 0 0 223 0" fill="none"/>
+<circle cx="-184" cy="40" r="12" fill="#ff977e"/>
+</g>
+<g fill="#193ed2" class="spark"><use href="#star" x="956" y="76"/></g>
+<use href="#star" transform="translate(680 87) scale(.62)" fill="#193ed2"/>
+<use href="#star" transform="translate(951 263) scale(.74)" fill="#ff866e"/>
+</svg>
